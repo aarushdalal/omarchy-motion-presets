@@ -1,5 +1,12 @@
 # Changelog
 
+## Preview refresh — 2026-11-04
+
+- Replace all 19 recordings, GIF previews and posters with new terminal-only motion demonstrations; add matching WebM files and gallery playback sources.
+- Keep each video at most 12 seconds, 1440 pixels wide and 60 FPS, with no audio or source metadata.
+- Record the next style while background workers convert and save completed clips; use a five-second launcher countdown, exact preset filenames and safe replacement backups.
+- Add offline regressions for capture/conversion overlap and validated atomic exports.
+
 ## [1.1.0] - 2026-10-11
 
 - Transactional selector, serialized atomic updates and rollback on rejected compositor reloads; full 19-preset DaemonOS provider, intensity and reduced-motion support.

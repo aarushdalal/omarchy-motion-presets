@@ -87,9 +87,21 @@ I did not write Omarchy, Quickshell, or Hyprland from scratch. What I contribute
 | `tokyo` | [![Tokyo preview](assets/showcase/previews/tokyo.gif)](https://aarushdalal.github.io/omarchy-motion-presets/#tokyo)<br>[Video](https://aarushdalal.github.io/omarchy-motion-presets/#tokyo) |
 | `unfold` | [![Unfold preview](assets/showcase/previews/unfold.gif)](https://aarushdalal.github.io/omarchy-motion-presets/#unfold)<br>[Video](https://aarushdalal.github.io/omarchy-motion-presets/#unfold) |
 
-Recordings are historical demonstrations of the project. The desktop status bar is cropped from the motion recordings. Audio and source metadata are removed. See [showcase details](docs/SHOWCASE.md).
+All 19 previews were refreshed on November 4, 2026 with terminal launches, tiling, floating, resizing, workspace switches and window exits. Each clip is at most 12 seconds, at 1440 pixels wide and 60 FPS. The desktop status bar is cropped from the motion recordings. Audio and source metadata are removed. See [showcase details](docs/SHOWCASE.md).
 
 ---
+
+## Record new previews
+
+```bash
+./bin/record-showcase
+```
+
+The launcher waits five seconds, then cycles through every installed animation preset. After each capture, background workers convert and save that clip while the next preset records. Two workers are used by default; `--jobs 1` limits conversion to one worker. Use `--only tokyo cosmic` to record selected styles.
+
+MP4s are saved to `~/Videos/Omarchy Motion Presets/`. MP4 and WebM copies are saved to this checkout's `assets/showcase/`, named exactly after the preset (for example, `tokyo.mp4` and `tokyo.webm`). Existing outputs are backed up before replacement. Recording logs and recovery files stay outside the repository under `~/Work/motion-preset-preview/`. Nothing is uploaded automatically.
+
+The sequence uses a clean editor, CMatrix and a signal display on two empty workspaces. It restores the original motion settings and desktop afterward. See [recording details](docs/SHOWCASE.md) for dependencies, recovery and release review.
 
 ## Repository Structure
 

@@ -10,3 +10,4 @@ jobs:
           python-version: "3.11"
       - run: sudo apt-get update && sudo apt-get install -y lua5.4
       - run: python3 tests/test_refinement.py
+      - run: python3 tests/test_recorder.py
