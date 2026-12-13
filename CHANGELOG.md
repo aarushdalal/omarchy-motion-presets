@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.1] - 2026-12-14
+
+- Calibrate bezier curves and leaf speeds across all 19 Hyprland `animations/*.lua` presets to ensure smoother acceleration/deceleration and consistent `fadeIn`/`fadeOut` ordering relative to window/layer transitions.
+- Tighten `qml/Motion.qml` preset micro/standard/expressive durations, `springOvershoot`, `liquidMoveDuration`, and `liquidStretchMax` to match the calibrated compositor presets.
+- Add `test_presets_curve_and_timing_invariants` in `tests/test_refinement.py` validating bezier bounds, leaf completeness, and fade/window timing invariants across all 19 presets.
+
 ## Preview refresh — 2026-11-04
 
 - Replace all 19 recordings, GIF previews and posters with new terminal-only motion demonstrations; add matching WebM files and gallery playback sources.

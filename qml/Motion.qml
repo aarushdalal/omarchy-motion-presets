@@ -94,23 +94,23 @@ QtObject {
     switch (activePreset) {
       case "quantum": return 110
       case "ghost": return 125
-      case "snappy": return 140
-      case "snap": return 150
-      case "ignition": return 165
-      case "tokyo": return 175
-      case "cyberpunk": return 185
-      case "matrix": return 190
-      case "liquid": return 195
-      case "orbit": return 205
-      case "unfold": return 220
-      case "cosmic": return 230
-      case "bloom": return 240
-      case "fluid": return 250
-      case "parallax": return 255
-      case "morph": return 270
-      case "comic": return 260
-      case "jelly": return 280
-      default: return 200
+      case "snappy": return 135
+      case "snap": return 145
+      case "ignition": return 155
+      case "tokyo": return 165
+      case "cyberpunk": return 175
+      case "matrix": return 175
+      case "liquid": return 185
+      case "orbit": return 190
+      case "unfold": return 200
+      case "cosmic": return 215
+      case "bloom": return 220
+      case "fluid": return 230
+      case "parallax": return 235
+      case "comic": return 240
+      case "morph": return 245
+      case "jelly": return 250
+      default: return 190
     }
   }
 
@@ -118,24 +118,24 @@ QtObject {
     if (reducedMotion) return 60
     switch (activePreset) {
       case "quantum": return 150
-      case "ghost": return 170
-      case "snappy": return 190
-      case "snap": return 210
-      case "ignition": return 230
-      case "tokyo": return 240
-      case "cyberpunk": return 250
-      case "matrix": return 260
-      case "orbit": return 265
-      case "liquid": return 270
-      case "unfold": return 300
-      case "cosmic": return 310
-      case "bloom": return 330
-      case "fluid": return 330
-      case "parallax": return 340
-      case "comic": return 350
-      case "jelly": return 370
-      case "morph": return 380
-      default: return 280
+      case "ghost": return 165
+      case "snappy": return 185
+      case "snap": return 200
+      case "ignition": return 215
+      case "tokyo": return 225
+      case "cyberpunk": return 235
+      case "matrix": return 240
+      case "orbit": return 245
+      case "liquid": return 250
+      case "unfold": return 275
+      case "cosmic": return 285
+      case "bloom": return 300
+      case "fluid": return 300
+      case "parallax": return 305
+      case "comic": return 315
+      case "jelly": return 330
+      case "morph": return 340
+      default: return 260
     }
   }
 
@@ -203,11 +203,11 @@ QtObject {
     if (reducedMotion || intensity === "subtle") return 1.0
     var mult = (intensity === "expressive") ? 1.18 : 1.0
     switch (activePreset) {
-      case "jelly": return 1.32 * mult
-      case "comic": return 1.34 * mult
-      case "liquid": return 1.22 * mult
-      case "cyberpunk": return 1.20 * mult
-      case "cosmic": return 1.18 * mult
+      case "jelly": return 1.26 * mult
+      case "comic": return 1.26 * mult
+      case "liquid": return 1.16 * mult
+      case "cyberpunk": return 1.16 * mult
+      case "cosmic": return 1.14 * mult
       case "tokyo": return 1.15 * mult
       case "ignition": return 1.14 * mult
       case "orbit": return 1.12 * mult
@@ -287,23 +287,23 @@ QtObject {
     switch (activePreset) {
       case "quantum": return Math.round(90 * scale)
       case "ghost": return Math.round(110 * scale)
-      case "snappy": return Math.round(120 * scale)
-      case "snap": return Math.round(135 * scale)
-      case "cyberpunk": return Math.round(190 * scale)
-      case "ignition": return Math.round(220 * scale)
-      case "tokyo": return Math.round(230 * scale)
-      case "matrix": return Math.round(250 * scale)
-      case "orbit": return Math.round(270 * scale)
-      case "unfold": return Math.round(290 * scale)
-      case "cosmic": return Math.round(310 * scale)
-      case "liquid": return Math.round(340 * scale)
-      case "bloom": return Math.round(350 * scale)
-      case "comic": return Math.round(360 * scale)
-      case "fluid": return Math.round(370 * scale)
-      case "parallax": return Math.round(380 * scale)
-      case "jelly": return Math.round(400 * scale)
-      case "morph": return Math.round(460 * scale)
-      default: return Math.round(260 * scale)
+      case "snappy": return Math.round(115 * scale)
+      case "snap": return Math.round(130 * scale)
+      case "cyberpunk": return Math.round(180 * scale)
+      case "ignition": return Math.round(205 * scale)
+      case "tokyo": return Math.round(215 * scale)
+      case "matrix": return Math.round(230 * scale)
+      case "orbit": return Math.round(245 * scale)
+      case "unfold": return Math.round(265 * scale)
+      case "cosmic": return Math.round(280 * scale)
+      case "liquid": return Math.round(300 * scale)
+      case "bloom": return Math.round(310 * scale)
+      case "comic": return Math.round(315 * scale)
+      case "fluid": return Math.round(320 * scale)
+      case "parallax": return Math.round(325 * scale)
+      case "jelly": return Math.round(340 * scale)
+      case "morph": return Math.round(380 * scale)
+      default: return Math.round(240 * scale)
     }
   }
 
@@ -311,22 +311,22 @@ QtObject {
   readonly property real liquidStretchMax: {
     if (reducedMotion) return 1.0
     switch (activePreset) {
-      case "jelly": return 1.32        // 32% jelly stretch!
-      case "liquid": return 1.26       // 26% liquid stretch!
-      case "comic": return 1.22
-      case "cyberpunk": return 1.18
-      case "tokyo": return 1.15
-      case "ignition": return 1.14
-      case "orbit": return 1.12
-      case "bloom": return 1.12
-      case "morph": return 1.10
-      case "cosmic": return 1.08
-      case "fluid": return 1.08
+      case "jelly": return 1.26        // 26% jelly stretch!
+      case "liquid": return 1.20       // 20% liquid stretch!
+      case "comic": return 1.18
+      case "cyberpunk": return 1.16
+      case "tokyo": return 1.14
+      case "ignition": return 1.13
+      case "orbit": return 1.11
+      case "bloom": return 1.10
+      case "morph": return 1.08
+      case "cosmic": return 1.07
+      case "fluid": return 1.07
       case "snap": return 1.02         // Crisp snap with minimal stretch
       case "snappy": return 1.02
       case "ghost": return 1.01
       case "quantum": return 1.0
-      default: return 1.10
+      default: return 1.08
     }
   }
 
@@ -337,20 +337,20 @@ QtObject {
       case "ghost": return Math.round(75 * intensityScale)
       case "snappy": return Math.round(80 * intensityScale)
       case "snap": return Math.round(85 * intensityScale)
-      case "tokyo": return Math.round(110 * intensityScale)
-      case "ignition": return Math.round(125 * intensityScale)
-      case "cyberpunk": return Math.round(135 * intensityScale)
-      case "orbit": return Math.round(145 * intensityScale)
-      case "unfold": return Math.round(155 * intensityScale)
-      case "matrix": return Math.round(160 * intensityScale)
-      case "cosmic": return Math.round(165 * intensityScale)
-      case "liquid": return Math.round(180 * intensityScale)
-      case "bloom": return Math.round(185 * intensityScale)
-      case "jelly": return Math.round(200 * intensityScale)
-      case "comic": return Math.round(205 * intensityScale)
-      case "fluid": return Math.round(210 * intensityScale)
-      case "morph": return Math.round(230 * intensityScale)
-      default: return Math.round(135 * intensityScale)
+      case "tokyo": return Math.round(105 * intensityScale)
+      case "ignition": return Math.round(120 * intensityScale)
+      case "cyberpunk": return Math.round(130 * intensityScale)
+      case "orbit": return Math.round(135 * intensityScale)
+      case "unfold": return Math.round(145 * intensityScale)
+      case "matrix": return Math.round(150 * intensityScale)
+      case "cosmic": return Math.round(155 * intensityScale)
+      case "liquid": return Math.round(165 * intensityScale)
+      case "bloom": return Math.round(170 * intensityScale)
+      case "jelly": return Math.round(180 * intensityScale)
+      case "comic": return Math.round(185 * intensityScale)
+      case "fluid": return Math.round(185 * intensityScale)
+      case "morph": return Math.round(195 * intensityScale)
+      default: return Math.round(130 * intensityScale)
     }
   }
 
